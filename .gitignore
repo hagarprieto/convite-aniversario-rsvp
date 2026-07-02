@@ -1,0 +1,23 @@
+# ─── Configuração local (credenciais — nunca versionar) ──────────────────────
+/config.php
+
+# ─── Dados pessoais do evento (planilha de convidados, artes do convite) ─────
+/convidados.xlsx
+/convite-40-anos*.png
+
+# ─── Imagens da home (banner/topo) — específicas de cada evento ─────────────
+/assets/img/*
+!/assets/img/.gitkeep
+
+# ─── Uploads de usuários (conteúdo dinâmico, não é código) ───────────────────
+/assets/uploads/gifts/*
+!/assets/uploads/gifts/.gitkeep
+/admin/assets/uploads/gifts/*
+!/admin/assets/uploads/gifts/.gitkeep
+
+# ─── Sistema / editores ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
