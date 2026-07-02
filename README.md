@@ -30,7 +30,7 @@ ou no XAMPP local, sem dependências externas.
 
 1. **Clone o repositório** dentro da pasta do seu servidor (ex.: `htdocs` do XAMPP):
    ```bash
-   git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+   git clone https://github.com/hagarprieto/convite-aniversario-rsvp.git
    ```
 
 2. **Crie o arquivo de configuração** a partir do modelo:
@@ -42,9 +42,9 @@ ou no XAMPP local, sem dependências externas.
    credenciais nunca serão publicadas.
 
 3. **Crie o banco de dados**, de uma das duas formas:
-   - **Automática (recomendada):** acesse `http://localhost/SEU_PROJETO/setup/install.php`
-     pelo navegador. Ele cria o banco, as tabelas e um admin padrão
-     (`admin` / `admin123`).
+   - **Automática (recomendada):** acesse `http://localhost/convite-aniversario-rsvp/setup/install.php`
+     pelo navegador (ajuste o nome da pasta se tiver clonado com outro nome). Ele
+     cria o banco, as tabelas e um admin padrão (`admin` / `admin123`).
    - **Manual:** importe a estrutura pública em [`database/schema.sql`](database/schema.sql)
      no seu banco e crie o admin manualmente (veja abaixo).
 
